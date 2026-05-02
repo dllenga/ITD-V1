@@ -1,0 +1,8 @@
+apscheduler
+fastapi
+httpx
+psycopg[binary]
+pydantic-settings
+python-dotenv
+sqlalchemy
+uvicorn[standard]
